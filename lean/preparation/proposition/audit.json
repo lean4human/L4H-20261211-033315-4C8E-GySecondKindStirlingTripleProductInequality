@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty set has one partition into zero blocks and none into a positive number of blocks. A nonempty set has no partition into zero blocks.",
+      "clause": "partition-count",
+      "conclusion": "Each occurrence of the local Stirling function in the product therefore denotes the ordinary second-kind count selected by the author's braces.",
+      "definitions": "Separating partitions by whether a newly inserted element is a singleton gives the two terms used by the successor row. This identifies the recursor with the partition count described in the manuscript.",
+      "dependencies": "Initialization, a zero-column branch and natural-number recursion determine all values of the local function with the standard arithmetic operations.",
+      "hypotheses": "The manuscript specifies exactly the given number of nonempty blocks. Insertion into an existing block has as many choices as there are blocks.",
+      "nonvacuity": "Partitions of a two-element set into one block give the value one, and partitions into two blocks give the value one.",
+      "quantifiers": "The definition applies to each nonnegative set size and block count, as required by every factor of the universally quantified conjecture.",
+      "scope_and_credit": "Gy's notation on printed page 2 and his generating function on page 6 identify this same ordinary second-kind function. The manuscript spells out the standard combinatorial meaning.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base row includes the empty partition, and the successor rows keep the zero column equal to zero. These values determine the factors whose indices reach zero when j is one.",
+      "clause": "boundary-and-recurrence",
+      "conclusion": "The arithmetic branch returns the block count times the previous row at that same count plus the previous row at the preceding count, with the same index and coefficient as the manuscript.",
+      "definitions": "The recursor starts with one at zero blocks and zero at positive block counts. A successor row has zero at block count zero.",
+      "dependencies": "The local recurrence uses the natural-number recursor, a zero test and ordinary multiplication and addition. The PDF uses the second-kind recurrence in the proof of Theorem 2.1.",
+      "hypotheses": "For a positive block count the zero-column guard selects the arithmetic branch. Taking the predecessor of the block count there gives the integer index in the recurrence.",
+      "nonvacuity": "In the first successor row the positive block count one gives one via the preceding count zero, while zero blocks use the explicit boundary branch.",
+      "quantifiers": "The initial row specifies all natural block counts and the recursive step applies to every natural set size. The arithmetic recurrence uses positive block counts.",
+      "scope_and_credit": "These values and the recurrence make explicit the standard Stirling conventions underlying Gy's first display. They are part of the definition rather than further assumptions on the triple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The chain admits j equal to one, j equal to p and p equal to n, including when all three indices coincide. All decremented indices are still valid.",
+      "clause": "ordered-integer-triples",
+      "conclusion": "For each admissible triple the target requires the single weak product inequality. Converting from admissible integers to natural numbers preserves the operands and comparisons.",
+      "definitions": "The variables n, p and j label the same rows and columns throughout the manuscript, PDF and target. Each decremented variable is positive before subtraction.",
+      "dependencies": "Integer positivity follows from the source chain itself. Natural numbers therefore supply the same domain using the ordinary order on the indices.",
+      "hypotheses": "The Lean arrows impose one at most j, then j at most p, then p at most n. Equality is permitted in each comparison.",
+      "nonvacuity": "The all-ones triple lies on the boundary, and n equal to four, p equal to three and j equal to two give a strictly ordered interior triple.",
+      "quantifiers": "The paper quantifies over all integer triples under the displayed chain. Exactly those triples are represented by the natural-number variables subject to the three Lean premises.",
+      "scope_and_credit": "The wording is the shared quantifier in Gy's Conjecture 2.1 on printed page 4. The registration attaches it to the independently stated second-kind display.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "With j equal to one both products vanish for n greater than one and are one at the all-ones triple. If either adjacent pair is equal, the matching diagonal factors are one and the two products agree.",
+      "clause": "second-kind-triple-product",
+      "conclusion": "The source and Lean each multiply the pairs p minus one and j minus one, n minus one and p minus one, and n and j on the left. The right multiplies p and j, n and p, and n minus one and j minus one. The left product is at least the right product.",
+      "definitions": "Each of the six factors uses the same locally defined second-kind Stirling function. The order of each pair in the manuscript follows the upper and lower entries of the braces in the PDF.",
+      "dependencies": "Both products are natural-number products and the weak order agrees with the comparison of the same integer counts in the source. The target does not divide by any Stirling value.",
+      "hypotheses": "The index order guarantees the values with decremented indices exist in the same natural-number domain and allows all equalities in the source chain.",
+      "nonvacuity": "For n equal to four, p equal to three and j equal to two the left product is twenty-one and the right product is eighteen, so the target includes a concrete comparison away from the equal-index cases.",
+      "quantifiers": "The comparison is required for each admissible triple of indices, with all three variables still universally quantified in the surrounding declaration.",
+      "scope_and_credit": "This is the first display of René Gy's Conjecture 2.1. The paper's proofs in Section 3 cover special cases, and the archived polynomial-coefficient refutation concerns a separate question on printed page 16.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2c41154f42c2d5e5ddd0d0006a65734b9089eb704c8f15a5ebacc72abd0cc643",
+  "repository": "lean4human/L4H-20261211-033315-4C8E-GySecondKindStirlingTripleProductInequality",
+  "reviewer_operation": "site-review-QUvarLja7FYP58j5adItFXlVw_IV_N-TFqcXKxi_gHI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first display of René Gy's Conjecture 2.1 is a complete assertion under the ordered-integer quantifier. The frozen manuscript and the Lean target preserve all six second-kind factors, the weak comparison and every admissible boundary. The paper labels both kinds separately by their delimiters and connects this display to the lower binomial bound. The accompanying first-kind display and the later coefficient questions have independent source coordinates.",
+  "source_digest": "72fbadbd39f74a39ae7b1f37a97afc12f2c55a8136626f17e520559af000b1fc",
+  "target_id": "proposition"
+}
