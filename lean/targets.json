@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-033315-4C8E-GySecondKindStirlingTripleProductInequality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S(m,k)$ be the ordinary Stirling number of the second kind, the number of partitions of an $m$-element set into exactly $k$ nonempty blocks. Prove that for all integers $n,p,j$ with $1\\le j\\le p\\le n$,\n\n$$\nS(p-1,j-1)\\,S(n-1,p-1)\\,S(n,j)\n\\;\\ge\\;\nS(p,j)\\,S(n,p)\\,S(n-1,j-1).\n$$",
+          "title": "Gy’s second-kind Stirling triple-product conjecture",
+          "value": "The inequality would show that the Stirling-number lower bound for a binomial coefficient is nonincreasing in the shift. Gy shows that the conjecture yields a refinement of row log-concavity for second-kind Stirling numbers."
+        },
+        "zh": {
+          "statement": "设 $S(m,k)$ 为普通第二类斯特林数，即将一个含 $m$ 个元素的集合划分成恰好 $k$ 个非空块的方式数。证明对所有满足 $1\\le j\\le p\\le n$ 的整数 $n,p,j$，都有\n\n$$\nS(p-1,j-1)\\,S(n-1,p-1)\\,S(n,j)\n\\;\\ge\\;\nS(p,j)\\,S(n,p)\\,S(n-1,j-1).\n$$",
+          "title": "Gy 关于第二类斯特林数三重乘积不等式的猜想",
+          "value": "这条不等式将说明，用第二类斯特林数给出的二项式系数下界随平移参数增大而单调不增。Gy 还给出了这条猜想如何推出比第二类斯特林数的行对数凹性更强的不等式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "René Gy"
+        ],
+        "locator": "Section 2, printed page 4, the first displayed inequality of Conjecture 2.1. The preceding paragraph relates it to the observed monotonicity of the lower bound.",
+        "path": "README.md",
+        "prior_credit": "René Gy posed this inequality as the second-kind part of Conjecture 2.1.",
+        "revision": "f05ea6e22ca67a915bcefe638d33c490b4c317b0",
+        "sha256": "72fbadbd39f74a39ae7b1f37a97afc12f2c55a8136626f17e520559af000b1fc"
+      },
+      "state": "preparing",
+      "target_digest": "7fa484cf68ff8179ecb0fb9af8bf17095eb3d70a6c9db4cb4f1d55462e785f3c"
+    }
+  }
 }
