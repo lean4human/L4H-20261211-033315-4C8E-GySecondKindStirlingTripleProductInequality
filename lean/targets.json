@@ -24,6 +24,30 @@
           "value": "这条不等式将说明，用第二类斯特林数给出的二项式系数下界随平移参数增大而单调不增。Gy 还给出了这条猜想如何推出比第二类斯特林数的行对数凹性更强的不等式。"
         }
       },
+      "review": {
+        "boundary_cases": "If j is one and n exceeds one, both products vanish by the zero column. At the all-ones triple both are one. At j equal to p or p equal to n the diagonal entries are one and the products agree.",
+        "correspondence": {
+          "conclusion": "The left-hand top and bottom pairs are p minus one with j minus one, n minus one with p minus one, and n with j. The right-hand pairs are p with j, n with p, and n minus one with j minus one. The comparison is greater than or equal to.",
+          "correspondence": "The initial row and the zero-column guard implement all three boundary values. The successor row computes the recurrence with the current block count. The six factors and the comparison then translate directly.",
+          "definitions": "Braces denote ordinary second-kind Stirling numbers. The frozen English manuscript gives their set-partition meaning, boundary values and recurrence, which agree with the journal's second-kind recurrence and generating function.",
+          "hypotheses": "The three ordered integers are positive. Lean quantifies over natural numbers and imposes one at most j, j at most p, and p at most n in that order.",
+          "reviewer": "site-review-QUvarLja7FYP58j5adItFXlVw_IV_N-TFqcXKxi_gHI",
+          "scope": "The registration covers the first displayed inequality in full. The second display is Gy's separately stated first-kind inequality, and the later polynomial coefficient question concerns a different proposition.",
+          "source_statement": "René Gy states the ordered-integer quantifier and the weak second-kind triple-product inequality in the first display of Conjecture 2.1 on printed page 4."
+        },
+        "dependencies": "The target imports Mathlib and defines its Stirling function by the natural-number recursor and arithmetic. The statement uses no assumption about binomial bounds, symmetric polynomials, or an external resolution theorem.",
+        "domains": "The ordered integer triples and the constrained natural-number triples are in bijection. Each decremented index is positive before decrementing, so natural subtraction yields the same index as integer subtraction.",
+        "evidence": {
+          "audit_sha256": "29c0f08c5e03601b45244a42ac29eae89c1ffc6259bba5cdd5bfe7bfdf23fd7e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2c41154f42c2d5e5ddd0d0006a65734b9089eb704c8f15a5ebacc72abd0cc643"
+        },
+        "nonvacuity": "The all-ones triple satisfies the hypotheses, and so does n equal to four, p equal to three, j equal to two, where the two products evaluate to twenty-one and eighteen.",
+        "preparer": "site-publication-f05ea6e22ca67a915bcefe638d33c490b4c317b0",
+        "reviewer": "site-review-QUvarLja7FYP58j5adItFXlVw_IV_N-TFqcXKxi_gHI",
+        "source_sha256": "72fbadbd39f74a39ae7b1f37a97afc12f2c55a8136626f17e520559af000b1fc",
+        "target_digest": "7fa484cf68ff8179ecb0fb9af8bf17095eb3d70a6c9db4cb4f1d55462e785f3c"
+      },
       "source": {
         "authors": [
           "René Gy"
@@ -34,7 +58,7 @@
         "revision": "f05ea6e22ca67a915bcefe638d33c490b4c317b0",
         "sha256": "72fbadbd39f74a39ae7b1f37a97afc12f2c55a8136626f17e520559af000b1fc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7fa484cf68ff8179ecb0fb9af8bf17095eb3d70a6c9db4cb4f1d55462e785f3c"
     }
   }
